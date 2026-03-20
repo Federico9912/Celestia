@@ -1,0 +1,7 @@
+{
+  "name": "Celestia - Real-time Astrological Clock",
+  "description": "A real-time astrological clock visualizing planetary positions and Placidus houses based on your location. Features AI-powered cosmic insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "lib": ["deno.window"],
+    "types": [
+      "https://deno.land/x/deno@v1.37.0/cli/tsc/dts/lib.deno.d.ts"
+    ]
+  },
+  "lint": {
+    "files": {
+      "include": ["**/*.ts"],
+      "exclude": ["node_modules"]
+    }
+  },
+  "fmt": {
+    "files": {
+      "include": ["**/*.ts"],
+      "exclude": ["node_modules"]
+    }
+  },
+  "importMap": "./import_map.json"
+}
