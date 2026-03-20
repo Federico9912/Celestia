@@ -392,7 +392,7 @@ export default function App() {
       setCurrentChatSessionId(session.id);
   };
 
-  if (!activeData) return (
+  if (!activeData || authLoading) return (
     <div className="min-h-screen bg-cosmos-950 flex flex-col items-center justify-center text-cosmos-gold">
       <div className="animate-spin-slow text-4xl mb-4">✵</div>
       <p className="font-serif tracking-widest animate-pulse">Consulting the Ephemeris...</p>
